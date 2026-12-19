@@ -12,4 +12,4 @@ A personal portfolio website built with **Python** and **Flask** to showcase my 
 pip install -r requirements.txt
 python app.py
 ```
-Then open `[http://127.0.0.1:5000](http://127.0.0.1:5000)` in your browser.
+Then open http://127.0.0.1:5000 in your browser.
